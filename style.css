@@ -1,0 +1,189 @@
+/* Общие стили */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  background: #f5f7fa;
+  color: #1a1f71;
+  position: relative;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #1a1f71, #3b4cca);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+  position: relative;
+  z-index: 2;
+}
+
+header h1 {
+  font-size: 3em;
+  margin-bottom: 0.3em;
+}
+
+header p {
+  font-size: 1.3em;
+  opacity: 0.9;
+}
+
+/* Навигация */
+nav {
+  margin-top: 20px;
+}
+
+nav a {
+  display: inline-block;
+  margin: 0 15px;
+  font-weight: 600;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Главный блок */
+.intro {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.intro h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.intro p {
+  font-size: 1.2em;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+  opacity: 0.85;
+}
+
+/* Кнопка действия */
+.button {
+  display: inline-block;
+  background: #d4af37;
+  color: #1a1f71;
+  font-weight: 700;
+  padding: 12px 25px;
+  margin-top: 30px;
+  border-radius: 8px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Блоки особенностей */
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 50px 20px;
+  gap: 20px;
+}
+
+.feature-card {
+  background: white;
+  color: #1a1f71;
+  border-radius: 12px;
+  padding: 30px 20px;
+  max-width: 300px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px 10px;
+  background: #1a1f71;
+  color: white;
+  opacity: 0.8;
+  font-size: 0.9em;
+}
+
+/* Анимированный декоративный круг */
+.circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: rgba(212, 175, 55, 0.2);
+  position: absolute;
+  top: 50px;
+  left: -60px;
+  animation: moveCircle 12s infinite alternate ease-in-out;
+  z-index: 1;
+}
+
+@keyframes moveCircle {
+  0% { transform: translate(0,0); }
+  50% { transform: translate(200px, 150px); }
+  100% { transform: translate(0,0); }
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.quote {
+  text-align: center;
+  font-style: italic;
+  font-size: 1.3em;
+  color: #3b4cca;
+  margin: 50px 20px;
+  opacity: 0.85;
+}
+.feature-card i {
+  color: #1c3f97;
+  margin-bottom: 15px;
+}
+.cta {
+  text-align: center;
+  padding: 80px 20px;
+  background: #3b4cca;
+  color: white;
+}
+
+.cta p {
+  margin: 20px 0;
+  font-size: 1.1em;
+  opacity: 0.9;
+}
+.circle2 {
+  width: 80px;
+  height: 80px;
+  background: rgba(212, 175, 55, 0.15);
+  top: 200px;
+  left: 80%;
+  animation: moveCircle2 15s infinite alternate ease-in-out;
+}
+
+@keyframes moveCircle2 {
+  0% { transform: translate(0,0); }
+  50% { transform: translate(-150px, 200px); }
+  100% { transform: translate(0,0); }
+}
+
