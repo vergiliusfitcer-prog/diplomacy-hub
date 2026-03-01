@@ -1,72 +1,132 @@
 <!DOCTYPE html>
-<html lang="ru">
-<head><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>© 2025 Diplomacy Hub — Академический ресурс по международным отношениям
-</title>
-  <link rel="stylesheet" href="style.css">
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeoPulse — The Living Map of Power</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Декоративный элемент -->
-  <div class="circle"></div>
-<div class="circle circle2"></div>
-  <!-- Header -->
-  <header>
-    <h1>Diplomacy Hub</h1>
-    <p>Знания. Аналитика. Мир.</p>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="top-nav">
+    <a class="brand" href="index.html">GeoPulse</a>
     <nav>
-      <a href="pages/about.html">Обо мне</a>
-      <a href="pages/blog.html">Академия</a>
-      <a href="pages/resources.html">Ресурсы</a>
+      <a href="#geobrief">GeoBrief</a>
+      <a href="#power-shifts">Power Shifts</a>
+      <a href="#economic-signals">Economic Signals</a>
+      <a href="#youth-lab">Youth Diplomacy Lab</a>
+      <a href="#founder">Founder</a>
     </nav>
   </header>
 
-  <!-- Главный блок -->
   <main>
-    <section class="intro">
-      <h2>Добро пожаловать!</h2>
-      <p>Этот проект создан, чтобы помочь студентам и исследователям понять международные отношения проще, глубже и интереснее. Здесь вы найдете статьи, ресурсы и советы для студентов международных отношений.</p>
-      <button class="button" onclick="showMessage()">Узнать больше</button>
+    <section class="hero">
+      <p class="tag">The Living Map of Power</p>
+      <h1>Power is never static. It moves.</h1>
+      <p class="subtitle">
+        GeoPulse translates world events into clear geopolitical patterns through real-time signals,
+        systems thinking, and visual analysis.
+      </p>
     </section>
 
-    <section class="features">
-<div class="feature-card">
-  <i class="fas fa-book fa-2x"></i>
-  <h3>Академия</h3>
-  <p>Статьи, разборы событий, конспекты по международным отношениям.</p>
-</div>
-
-<div class="feature-card">
-  <i class="fas fa-link fa-2x"></i>
-  <h3>Ресурсы</h3>
-  <p>Полезные ссылки, PDF, курсы и материалы для обучения и подготовки.</p>
-</div>
-
-<div class="feature-card">
-  <i class="fas fa-envelope fa-2x"></i>
-  <h3>Контакты</h3>
-  <p>Связь с автором, обратная связь и сотрудничество.</p>
-</div>
-
+    <section class="map-panel" aria-labelledby="map-title">
+      <div class="map-head">
+        <h2 id="map-title">Interactive World Pulse</h2>
+        <p>Hover a region to see the current strategic pulse.</p>
+      </div>
+      <div class="map-wrap">
+        <svg viewBox="0 0 1000 480" class="world-map" role="img" aria-label="Stylized interactive world map">
+          <rect class="ocean" x="0" y="0" width="1000" height="480"></rect>
+          <path class="region" data-region="North America" d="M108,113 l131,-30 l72,20 l-4,42 l-38,21 l-59,4 l-18,32 l-64,-12 l-30,-43 z"></path>
+          <path class="region" data-region="South America" d="M276,223 l70,25 l28,71 l-23,83 l-39,52 l-44,-31 l6,-75 l-14,-54 z"></path>
+          <path class="region" data-region="Europe" d="M445,110 l70,-12 l35,24 l-13,31 l-74,10 l-30,-14 z"></path>
+          <path class="region" data-region="Africa" d="M482,174 l63,11 l30,57 l-24,133 l-68,37 l-53,-61 l7,-86 z"></path>
+          <path class="region" data-region="Middle East" d="M566,160 l86,16 l-6,39 l-69,12 l-26,-34 z"></path>
+          <path class="region" data-region="Asia" d="M594,96 l209,22 l86,49 l-30,65 l-107,32 l-67,-14 l-30,-39 l-50,3 l-21,-37 z"></path>
+          <path class="region" data-region="Oceania" d="M814,306 l95,19 l11,42 l-53,32 l-66,-18 l-15,-31 z"></path>
+        </svg>
+        <aside class="map-insight" id="regionInsight">
+          <h3>Global Overview</h3>
+          <p>Select a region to inspect diplomatic temperature, market pressure, and alliance drift.</p>
+          <ul>
+            <li>Diplomatic Temperature: <strong>Moderate</strong></li>
+            <li>Economic Pressure: <strong>Elevated</strong></li>
+            <li>Security Risk: <strong>Contained</strong></li>
+          </ul>
+        </aside>
+      </div>
     </section>
-  </main><section class="quote">
-  <p>“Diplomacy is the art of building bridges, not walls.”</p>
-</section>
 
+    <section class="cards" id="geobrief">
+      <article class="card">
+        <h3>GeoBrief <span>(60-second diplomacy)</span></h3>
+        <p>Fast strategic explainers that decode a major development in under one minute.</p>
+      </article>
+      <article class="card" id="power-shifts">
+        <h3>Power Shifts</h3>
+        <p>Deep analysis of second-order effects: how one event redistributes leverage globally.</p>
+      </article>
+      <article class="card" id="economic-signals">
+        <h3>Economic Signals</h3>
+        <p>How sanctions, oil, logistics, and trade policy transform diplomatic behavior.</p>
+      </article>
+      <article class="card" id="youth-lab">
+        <h3>Youth Diplomacy Lab</h3>
+        <p>A publication lane for emerging analysts to test ideas and shape public understanding.</p>
+      </article>
+      <article class="card" id="founder">
+        <h3>About the Founder</h3>
+        <p>A mission-first profile focused on building civic intelligence through applied IR analysis.</p>
+      </article>
+    </section>
 
-  <!-- Footer -->
+    <section class="project-description">
+      <h2>Project Overview</h2>
+      <p>
+        <strong>GeoPulse</strong> is an independent digital platform exploring how global events reshape
+        international power structures in real time.
+      </p>
+      <p>
+        The project combines geopolitical analysis, economic indicators, and interactive visualization
+        tools to make complex international dynamics understandable for a wider audience.
+      </p>
+      <p>
+        Through structured analysis, visual storytelling, and data-driven interpretation, GeoPulse aims
+        to create a new generation of informed global citizens.
+      </p>
+    </section>
+
+    <section class="innovation-grid">
+      <article class="innovation-card">
+        <h3>AI-Powered Scenario Simulator</h3>
+        <p>Choose an event and preview plausible geopolitical consequences across regions.</p>
+        <div class="simulator" id="simulator">
+          <button data-scenario="oil">Oil price rises +20%</button>
+          <button data-scenario="sanctions">Major sanctions package</button>
+          <button data-scenario="strait">Strategic strait disruption</button>
+        </div>
+        <p id="scenarioOutput" class="scenario-output">Run a scenario to view projected ripple effects.</p>
+      </article>
+
+      <article class="innovation-card">
+        <h3>Diplomacy Challenge Mode</h3>
+        <p>Weekly negotiation cases with conflicting national interests and constrained outcomes.</p>
+      </article>
+
+      <article class="innovation-card">
+        <h3>Geopolitical Volatility Index (GVI)</h3>
+        <p>A custom metric combining military posture, commodity instability, and alliance friction.</p>
+      </article>
+    </section>
+  </main>
+
   <footer>
-    <p>© 2025 Diplomacy Hub — Академический ресурс по международным отношениям
-</p>
+    <p>© 2026 GeoPulse — Independent geopolitical analysis platform.</p>
   </footer>
 
   <script src="script.js"></script>
 </body>
 </html>
-<section class="cta">
-  <h2>Хочешь больше материалов?</h2>
-  <p>Подпишись на обновления или свяжись со мной напрямую!</p>
-  <a href="pages/resources.html" class="button">Перейти к ресурсам</a>
-</section>
